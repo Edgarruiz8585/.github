@@ -43,8 +43,8 @@ index 0000000..ee4d308
 +<figure><img src="https://d3unf4s5rp9dfh.cloudfront.net/SDP/SNS_1280x630.jpg" alt="">
 +<figcaption>Demos, articles and documentation to help you make the most of the latest web features in Samsung Internet.</figcaption>
 +</figure>
-+
-+
++-https://paypal.me/edgarin8524jj?locale.x=es_XC&country.x=MX
++-https://www.samsung.com/mx/
 +<!-- paste posts here -->
 diff --git a/assets/css/style.scss b/assets/css/style.scss
 index cb83d4d..0ff37fd 100644
