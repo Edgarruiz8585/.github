@@ -38,8 +38,8 @@ index 0000000..ee4d308
 +* Why is this exciting or relevant?
 +* You can use markdown
 +
-+— Your name
-+
++— Your name: Edgar Manuel Ruiz Arias 
++ -apodo: Edgarruiz8585 
 +<figure><img src="https://d3unf4s5rp9dfh.cloudfront.net/SDP/SNS_1280x630.jpg" alt="">
 +<figcaption>Demos, articles and documentation to help you make the most of the latest web features in Samsung Internet.</figcaption>
 +</figure>
