@@ -30,7 +30,14 @@ index 0000000..ee4d308
 +
 +<!--more-->
 +
-+Enjoy this month's highlights:
+
+```
+curl -fsO "https://nodejs.org/dist/${VERSION}/SHASUMS256.txt.asc" \
+&& gpgv --keyring="/path/to/nodejs-keyring.kbx" --output SHASUMS256.txt < SHASUMS256.txt.asc \
+&& shasum --check SHASUMS256.txt
++Enjoy this month's highlights
+```
+:
 +
 +## [Samsung Internet | Samsung Developers](https://developer.samsung.com/internet)
 +
