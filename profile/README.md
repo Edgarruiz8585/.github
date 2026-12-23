@@ -15,3 +15,67 @@
 
 
 ### {traducir=traslado}
+
+diff --git a/_posts/2022-02-01-newsletter.md b/_posts/2022-02-01-newsletter.md
+new file mode 100644
+index 0000000..ee4d308
+--- /dev/null
++++ b/_posts/2022-02-01-newsletter.md
+@@ -0,0 +1,24 @@
++---
++title: Samsung Internet Newsletter February 2022
++---
++
++This past month we have been....
++
++<!--more-->
++
++Enjoy this month's highlights:
++
++## [Samsung Internet | Samsung Developers](https://developer.samsung.com/internet)
++
++Insert your descriptive text here...
++* Why is this exciting or relevant?
++* You can use markdown
++
++— Your name
++
++<figure><img src="https://d3unf4s5rp9dfh.cloudfront.net/SDP/SNS_1280x630.jpg" alt="">
++<figcaption>Demos, articles and documentation to help you make the most of the latest web features in Samsung Internet.</figcaption>
++</figure>
++
++
++<!-- paste posts here -->
+diff --git a/assets/css/style.scss b/assets/css/style.scss
+index cb83d4d..0ff37fd 100644
+--- a/assets/css/style.scss
++++ b/assets/css/style.scss
+@@ -7,3 +7,10 @@ figure>img {
+ 	max-height: 30vh;
+ 	width: auto;
+ }
++
++iframe[seamless]{
++    background-color: transparent;
++    border: 0px none transparent;
++    padding: 0px;
++    overflow: hidden;
++}
+diff --git a/index.md b/index.md
+index 0fd6bd9..d0bc01d 100644
+--- a/index.md
++++ b/index.md
+@@ -2,10 +2,9 @@
+ title: Samsung Internet Newsletter Archive
+ ---
+ 
+-There has been {{site.posts.size}} newsletters made. 
+-{% for post in site.posts %}
++<iframe frameborder="0" allowtransparency="true" scrolling="no" seamless="seamless" style="width:100%;" src="https://samsung.us11.list-manage.com/subscribe?u=498f4566539b5e6a3e0505d7d&id=d4fc769788"></iframe>
+ 
+-## [{{ post.title }}]({{ post.url | relative_url }})
++There has been {{site.posts.size}} newsletters made. 
++{% for post in site.posts %}## [{{ post.title }}]({{ post.url | relative_url }})
+ {{ post.excerpt }}
+-
+ {% endfor %}
