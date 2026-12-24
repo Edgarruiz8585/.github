@@ -1,5 +1,9 @@
 
 
+
+##### https://auth.cern.ch/auth/realms/cern/protocol/openid-connect/auth?client_id=application-portal&redirect_uri=https%3A%2F%2Fapplication-portal.web.cern.ch%2F&state=7aebecd2-57da-41b3-90c6-0575c8c29e06&response_mode=fragment&response_type=id_token%20token&scope=openid&nonce=6fdadf85-7dbf-413d-81d5-fab0d10505e8&code_challenge=zB4FGwkIdDz4BNY9lyFvX18ab0n2N68jZ6E9zNCXxE4&code_challenge_method=S256
+
+
 diff --git a/fbb.txt b/fbb.txt
 new file mode 100644
 index 0000000..f4ecdbe
