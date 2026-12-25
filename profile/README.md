@@ -1,5 +1,15 @@
 
 
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Brazil -->
+    <ontimcarrier carrier="retbr_retbr"        elabelpath="/system/etc/regulatory/regulatory_info_xt2053-5_br.png" />
+    <ontimcarrier carrier="amxbr_clarobr"      elabelpath="/system/etc/regulatory/regulatory_info_xt2053-5_br.png" />
+    <ontimcarrier carrier="timbr_timbr"        elabelpath=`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"/system/etc/regulatory/regulatory_info_xt2053-5_br.png" />
+
+</resources>
+
 
 ##### https://auth.cern.ch/auth/realms/cern/protocol/openid-connect/auth?client_id=application-portal&redirect_uri=https%3A%2F%2Fapplication-portal.web.cern.ch%2F&state=7aebecd2-57da-41b3-90c6-0575c8c29e06&response_mode=fragment&response_type=id_token%20token&scope=openid&nonce=6fdadf85-7dbf-413d-81d5-fab0d10505e8&code_challenge=zB4FGwkIdDz4BNY9lyFvX18ab0n2N68jZ6E9zNCXxE4&code_challenge_method=S256
 
