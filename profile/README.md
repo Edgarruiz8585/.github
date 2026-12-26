@@ -21,6 +21,14 @@ index 0000000..f4ecdbe
 +++ b/fbb.txt
 @@ -0,0 +1 @@
 +adding a new feature
+# Reference: #7028.
+# Documentation for feature-specific page for security overview at enterprise-level.
+versions:
+  fpt: '*'
+  ghec: '*'
+  ghes: '>= 3.7'
+  ghae: '>= 3.7'
+  
 
 ## Hi there 👋
 
