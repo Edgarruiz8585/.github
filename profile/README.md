@@ -6,7 +6,7 @@
     <!-- Brazil -->
     <ontimcarrier carrier="retbr_retbr"        elabelpath="/system/etc/regulatory/regulatory_info_xt2053-5_br.png" />
     <ontimcarrier carrier="amxbr_clarobr"      elabelpath="/system/etc/regulatory/regulatory_info_xt2053-5_br.png" />
-    <ontimcarrier carrier="timbr_timbr"        elabelpath=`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"/system/etc/regulatory/regulatory_info_xt2053-5_br.png" />
+    <ontimcarrier carrier="timbr_timbr"        labelpath=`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"/system/etc/regulatory/regulatory_info_xt2053-5_br.png" />
 
 </resources>
 
@@ -24,7 +24,7 @@ index 0000000..f4ecdbe
 # Reference: #7028.
 # Documentation for feature-specific page for security overview at enterprise-level.
 versions:
-  fpt: '*'
+  fpt: '*722960102320066137'
   ghec: '*'
   ghes: '>= 3.7'
   ghae: '>= 3.7'
