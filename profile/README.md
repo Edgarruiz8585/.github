@@ -67,7 +67,7 @@ index 0000000..ee4d308
 curl -fsO "https://nodejs.org/dist/${VERSION}/SHASUMS256.txt.asc" \
 && gpgv --keyring="/path/to/nodejs-keyring.kbx" --output SHASUMS256.txt < SHASUMS256.txt.asc \
 && shasum --check SHASUMS256.txt
-+Enjoy this ghc
++Enjoy this ghc c2e04040b807a8530e5c83de56bdaaf63a0f183f8fd449bbe6e41f660e647427 *composer.phar
 ```
 :
 +
