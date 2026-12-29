@@ -1,4 +1,4 @@
-#### @Edgarruiz8585
+##### *@Edgarruiz8585*
 
 
 # Documentation for new audit log events for custom patterns forn secret scanning.
