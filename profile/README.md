@@ -1,13 +1,13 @@
 ##### *@Edgarruiz8585*
 
 
-# Documentation for new audit log events for custom patterns forn secret scanning.
+####  Documentation for new audit log events for custom patterns forn secret scanning.
 You can <ruizariasedgarmanuel@gmail.com> export the log as JSON data or a comma-separated value (CSV) file with the **Export_versions:
-  ghec: '*'
+  ghec: '*default*'
   ghes: '>3.7'
-  ghae: '>3.7'** dropdown menu# Reference: #6615.
+  ghae: '**>3.7'** dropdown menu# Reference: #6615.
 versions:
-  ghec: '*'
+  ghec: '**default*'
   ghes: '>=3.5'
   ghae: '>= 3.5'{
   "mediaType": "application/vnd.dev.sigstore.bundle.v0.3+json",
